@@ -17,7 +17,7 @@ pnpm i
 Build the extension:
 
 ```bash
-pnpm build:all
+pnpm build
 ```
 
 ## License
