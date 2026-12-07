@@ -5,15 +5,16 @@ import process from 'node:process';
 
 esbuild.build({
   entryPoints: {
-    letterboxd: './src/js/letterboxd.ts',
-    popup: './src/popup.tsx',
+    letterboxd: './src/letterboxd/letterboxd.ts',
+    film: './src/film/film.tsx',
+    popup: './src/popup/popup.tsx',
   },
   bundle: true,
   outdir: 'dist',
   minify: true,
   sourcemap: true,
   metafile: true,
-  target: ['es2020'],
+  target: ['es2025'],
   plugins: [
     copy({ assets: { from: ['./src/manifest.json'], to: ['./'] } }),
     copy({ assets: { from: ['./src/css/*'], to: ['./'] } }),

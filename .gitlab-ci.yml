@@ -16,19 +16,19 @@ default:
 build:
   stage: npm
   script:
-    - pnpm i
-    - pnpm build:all
+    - pnpm ci
+    - pnpm build
 
 lint:
   stage: npm
   script:
-    - pnpm i
+    - pnpm ci
     - pnpm lint
 
 jest:
   stage: npm
   script:
-    - pnpm i
+    - pnpm ci
     - pnpm test
   artifacts:
     when: always

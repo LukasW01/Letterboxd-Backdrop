@@ -1,11 +1,12 @@
 {
   "compilerOptions": {
-    "target": "es6",
+    "target": "es2025",
     "module": "commonjs",
     "jsx": "react",
     "strict": true,
     "sourceMap": true,
     "esModuleInterop": true,
     "lib": ["es2020", "dom"],
+    "types": ["jest"],
   }
 }

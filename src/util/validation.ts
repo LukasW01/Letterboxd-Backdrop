@@ -1,8 +1,9 @@
 import * as yup from 'yup';
+import {IMG_REGEX} from "./regex";
 
 export const img = yup.object().shape({
     image: yup.string()
         .required()
         .url()
-        .matches(/^https?:\/\/[^\s/$.?#]+\.ltrbxd\.com(\?[^#\s]*)?.*\.(jpeg|jpg|gif|png|webp)$/),
+        .matches(IMG_REGEX),
 });

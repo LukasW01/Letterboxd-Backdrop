@@ -14,7 +14,7 @@ const backdrop = (url: string): void => {
 
         backdropContainer.innerHTML = `
           <div id="backdrop" class="backdrop-wrapper -loaded" data-backdrop="${url}" data-backdropmobile="${url}" data-backdrop2x="${url}" data-offset="0">
-            <div class="backdropimage js-backdrop-image" style="background-image: url(${url}); background-position: center -70px;"></div> <div class="backdropimage js-backdrop-image" style="background-position: center 0px; background-image: url(${url});"></div> 
+            <div class="backdropimage js-backdrop-image" style="background-image: url(${url}); background-position: center -70px;"></div> <div class="backdropimage js-backdrop-image" style="background-position: center 0; background-image: url(${url});"></div> 
             <div class="backdropmask js-backdrop-fade"></div>
           </div>
         `;

@@ -4,7 +4,7 @@ Browser extension that adds a custom backdrop image to your Letterboxd profile. 
 
 Note: This extension is not affiliated with Letterboxd in any way.
 
-![letterboxd-profile](data/letterboxd-profile.png)
+![profile](data/profile.png)
 
 ##  Getting Started
 

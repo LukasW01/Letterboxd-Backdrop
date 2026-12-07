@@ -1,4 +1,4 @@
-import usePopupStore from '../src/store/popupStore';
+import usePopupStore from '../src/popup/popupStore';
 import polyfill from 'webextension-polyfill';
 
 jest.mock('webextension-polyfill', () => ({
