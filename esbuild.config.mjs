@@ -5,7 +5,7 @@ import process from 'node:process';
 
 esbuild.build({
   entryPoints: {
-    letterboxd: './src/letterboxd/letterboxd.ts',
+    letterboxd: './src/letterboxd/letterboxd.tsx',
     film: './src/film/film.tsx',
     popup: './src/popup/popup.tsx',
   },
