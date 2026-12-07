@@ -1,20 +1,17 @@
 import ReactDOM from "react-dom/client";
-import React, {useEffect} from "react";
-import {getBackdrop} from "./backdrop";
+import React, {useEffect, useSyncExternalStore} from "react";
+import {getBackdrop, subscribeBackdrop} from "./backdrop";
 import useFilmStore from "./filmStore";
 
-type Film = {
-    url: string;
-};
-
-export const Film: React.FC<Film> = (props: Film) => {
+export const Film: React.FC = () => {
     const { image, setValue, eventListener } = useFilmStore();
+    const backdrop = useSyncExternalStore(subscribeBackdrop, getBackdrop);
 
     useEffect(() => eventListener(), [eventListener]);
 
     return (
-        <button type="button" style={{ width: '100%' }} disabled={image === props.url} onClick={() => setValue(props.url)}>
-            {image === props.url ? 'Current profile backdrop' : 'Use as profile backdrop'}
+        <button type="button" style={{ width: '100%' }} disabled={!backdrop || image === backdrop} onClick={() => backdrop && setValue(backdrop)}>
+            {image === backdrop ? 'Current profile backdrop' : 'Use as profile backdrop'}
         </button>
     );
 };
@@ -27,5 +24,5 @@ export const Film: React.FC<Film> = (props: Film) => {
     await useFilmStore.getState().loadValue();
 
     ReactDOM.createRoot(document.querySelector('#userpanel .js-actions-panel')!.appendChild(document.createElement('li')))
-        .render(<Film url={getBackdrop()!}/>);
+        .render(<Film/>);
 })();

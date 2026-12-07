@@ -11,3 +11,12 @@ export const getBackdrop = (): string | null => {
         return null;
     }
 };
+
+export const subscribeBackdrop = (callback: () => void): (() => void) => {
+    const observer = new MutationObserver(callback);
+    if (document.getElementById('backdrop')) {
+        observer.observe(document.getElementById('backdrop')!, { subtree: true, attributes: true, attributeFilter: ['style', 'data-backdrop'] });
+    }
+
+    return () => observer.disconnect();
+};
