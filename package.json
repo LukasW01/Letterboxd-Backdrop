@@ -3,10 +3,14 @@
   "version": "1.9.0",
   "scripts": {
     "build:esbuild": "node esbuild.config.mjs",
-    "build:tailwind": "tailwindcss -i src/css/styles.css -o src/css/tailwind.css",
+    "build:tailwind": "tailwindcss -i src/css/tailwind.css -o src/css/style.css",
     "build:web-ext": "web-ext build --source-dir=dist --overwrite-dest",
     "build": "pnpm run build:tailwind && pnpm run build:esbuild && pnpm run build:web-ext",
-    "lint": "eslint src/**/*.ts*",
+    "type-check": "tsc --build",
+    "lint": "eslint src/**/*.ts* && eslint test/**/*.ts*",
+    "lint:fix": "eslint src/**/*.ts* --fix && eslint test/**/*.ts* --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "test": "pnpm exec jest --ci --testResultsProcessor=jest-junit"
   },
   "dependencies": {
@@ -14,7 +18,7 @@
     "react-dom": "^19.3.1",
     "webextension-polyfill": "^0.12.0",
     "yup": "^1.7.1",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@craftamap/esbuild-plugin-html": "^0.9.0",
@@ -26,21 +30,24 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@types/webextension-polyfill": "^0.12.6",
-    "@typescript-eslint/eslint-plugin": "^8.76.0",
-    "@typescript-eslint/parser": "^8.76.0",
-    "globals": "^17.15.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "esbuild": "^0.28.2",
     "esbuild-plugin-copy": "^2.1.1",
     "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-react": "^7.37.5",
+    "globals": "^17.15.1",
     "jest": "^30.5.2",
     "jest-junit": "^17.0.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "react-scripts": "^5.0.1",
     "tailwindcss": "^4.3.5",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "web-ext": "^10.10.0"
   }
 }

@@ -11,7 +11,7 @@
 /web-ext-artifacts/
 
 # TailwindCSS
-tailwind.css
+style.css
 
 # npm
 node_modules/*

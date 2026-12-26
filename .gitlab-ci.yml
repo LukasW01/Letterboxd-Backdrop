@@ -24,6 +24,7 @@ lint:
   script:
     - pnpm ci
     - pnpm lint
+    - pnpm format:check
 
 jest:
   stage: npm

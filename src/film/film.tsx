@@ -1,28 +1,38 @@
 import ReactDOM from "react-dom/client";
-import React, {useEffect, useSyncExternalStore} from "react";
-import {getBackdrop, subscribeBackdrop} from "./backdrop";
+import React, { useEffect, useSyncExternalStore } from "react";
+import { getBackdrop, subscribeBackdrop } from "./backdrop";
 import useFilmStore from "./filmStore";
 
 export const Film: React.FC = () => {
-    const { image, setValue, eventListener } = useFilmStore();
-    const backdrop = useSyncExternalStore(subscribeBackdrop, getBackdrop);
+  const { image, setValue, eventListener } = useFilmStore();
+  const backdrop = useSyncExternalStore(subscribeBackdrop, getBackdrop);
 
-    useEffect(() => eventListener(), [eventListener]);
+  useEffect(() => eventListener(), [eventListener]);
 
-    return (
-        <button type="button" style={{ width: '100%' }} disabled={!backdrop || image === backdrop} onClick={() => backdrop && setValue(backdrop)}>
-            {image === backdrop ? 'Current profile backdrop' : 'Use as profile backdrop'}
-        </button>
-    );
+  return (
+    <button
+      type="button"
+      style={{ width: "100%" }}
+      disabled={!backdrop || image === backdrop}
+      onClick={() => backdrop && setValue(backdrop)}
+    >
+      {image === backdrop
+        ? "Current profile backdrop"
+        : "Use as profile backdrop"}
+    </button>
+  );
 };
 
 (async (): Promise<void> => {
-    if (!document.querySelector('#userpanel .js-actions-panel')) {
-        return;
-    }
+  if (!document.querySelector("#userpanel .js-actions-panel")) {
+    return;
+  }
 
-    await useFilmStore.getState().loadValue();
+  await useFilmStore.getState().loadValue();
 
-    ReactDOM.createRoot(document.querySelector('#userpanel .js-actions-panel')!.appendChild(document.createElement('li')))
-        .render(<Film/>);
+  ReactDOM.createRoot(
+    document
+      .querySelector("#userpanel .js-actions-panel")!
+      .appendChild(document.createElement("li")),
+  ).render(<Film />);
 })();

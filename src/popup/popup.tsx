@@ -8,28 +8,37 @@ import Footer from "../components/footer";
 import useStore from "./popupStore";
 
 const App: React.FC = () => {
-    const { image, error, setImage, setValue, removeValue, loadValue } = useStore();
+  const { image, error, setImage, setValue, removeValue, loadValue } =
+    useStore();
 
-    useEffect(() => {
-        loadValue();
-    }, [loadValue]);
+  useEffect(() => {
+    loadValue();
+  }, [loadValue]);
 
-    return (
-        <div>
-            <Main/>
-            <div className="mx-4 mb-2 border-gray-400 relative flex flex-col">
-                <label htmlFor="value" className="block my-1.5 text-sm font-medium text-white">
-                    URL
-                </label>
-                <div className="flex">
-                    <Input value={image} setValue={setImage} event={setValue} placeholder="https://ltrbxd.com/image.jpg"/>
-                    <Button event={removeValue} text="Delete Image"/>
-                </div>
-            </div>
-            <Alert alert={error.bool} text={error.text}/>
-            <Footer/>
+  return (
+    <div>
+      <Main />
+      <div className="relative mx-4 mb-2 flex flex-col border-gray-400">
+        <label
+          htmlFor="value"
+          className="my-1.5 block text-sm font-medium text-white"
+        >
+          URL
+        </label>
+        <div className="flex">
+          <Input
+            value={image}
+            setValue={setImage}
+            event={setValue}
+            placeholder="https://ltrbxd.com/image.jpg"
+          />
+          <Button event={removeValue} text="Delete Image" />
         </div>
-    );
+      </div>
+      <Alert alert={error.bool} text={error.text} />
+      <Footer />
+    </div>
+  );
 };
 
 ReactDOM.createRoot(document.getElementById("root")!).render(<App />);
