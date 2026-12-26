@@ -3,7 +3,7 @@
   "description": "Browser extension that adds a custom backdrop image to your Letterboxd profile.. ",
   "author": "Lukas Wigger",
   "manifest_version": 3,
-  "version": "1.9.0",
+  "version": "1.9.1",
   "browser_specific_settings": {
     "gecko": {
       "id": "Letterboxd-Backdrop@Lukas-W",

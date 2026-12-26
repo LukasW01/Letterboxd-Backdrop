@@ -1,6 +1,6 @@
 {
   "name": "letterboxd-backdrop",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "scripts": {
     "build:esbuild": "node esbuild.config.mjs",
     "build:tailwind": "tailwindcss -i src/css/tailwind.css -o src/css/style.css",
