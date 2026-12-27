@@ -7,8 +7,8 @@
     "build:web-ext": "web-ext build --source-dir=dist --overwrite-dest",
     "build": "pnpm run build:tailwind && pnpm run build:esbuild && pnpm run build:web-ext",
     "type-check": "tsc --build",
-    "lint": "eslint src/**/*.ts* && eslint test/**/*.ts*",
-    "lint:fix": "eslint src/**/*.ts* --fix && eslint test/**/*.ts* --fix",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "pnpm exec jest --ci --testResultsProcessor=jest-junit"

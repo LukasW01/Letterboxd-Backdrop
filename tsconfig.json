@@ -6,7 +6,7 @@
     "strict": true,
     "sourceMap": true,
     "esModuleInterop": true,
-    "lib": ["es2020", "dom"],
+    "lib": ["es2025", "dom"],
     "types": ["jest"],
     "paths": {
       "@/*": ["./src/*"]
