@@ -1,7 +1,7 @@
 import ReactDOM from "react-dom/client";
 import React from "react";
 import polyfill from "webextension-polyfill";
-import { tryCatch } from "../util/throw";
+import { tryCatch } from "@/util/throw";
 
 type Backdrop = {
   url: string;

@@ -1,4 +1,4 @@
-import { CSS_URL_REGEX, IMG_REGEX } from "../src/util/regex";
+import { CSS_URL_REGEX, IMG_REGEX } from "@/util/regex";
 
 describe("IMG_REGEX", () => {
   it.each(["jpeg", "jpg", "gif", "png", "webp"])(

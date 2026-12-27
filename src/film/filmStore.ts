@@ -1,4 +1,4 @@
-import { tryCatch } from "../util/throw";
+import { tryCatch } from "@/util/throw";
 import polyfill, { Storage } from "webextension-polyfill";
 import { create } from "zustand";
 

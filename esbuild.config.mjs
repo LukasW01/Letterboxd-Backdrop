@@ -16,6 +16,7 @@ esbuild
     sourcemap: true,
     metafile: true,
     target: ["es2025"],
+    tsconfig: "tsconfig.json",
     plugins: [
       copy({ assets: { from: ["./src/manifest.json"], to: ["./"] } }),
       copy({ assets: { from: ["./src/css/*"], to: ["./"] } }),

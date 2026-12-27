@@ -1,4 +1,4 @@
-import { CSS_URL_REGEX, IMG_REGEX } from "../util/regex";
+import { CSS_URL_REGEX, IMG_REGEX } from "@/util/regex";
 
 export const getBackdrop = (): string | null => {
   const url =

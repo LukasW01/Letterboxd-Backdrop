@@ -1,4 +1,4 @@
-import { img } from "../src/util/validation";
+import { img } from "@/util/validation";
 
 describe("img", () => {
   it("should accept letterboxd image URLs", () => {

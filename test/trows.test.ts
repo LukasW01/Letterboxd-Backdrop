@@ -1,4 +1,4 @@
-import { tryCatch } from "../src/util/throw";
+import { tryCatch } from "@/util/throw";
 
 describe("tryCatch", () => {
   it("should return result when promise resolves", async () => {

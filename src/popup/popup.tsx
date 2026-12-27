@@ -1,15 +1,15 @@
 import React, { useEffect } from "react";
 import ReactDOM from "react-dom/client";
-import Alert from "../components/alert";
-import Button from "../components/button";
-import Input from "../components/input";
-import Main from "../components/main";
-import Footer from "../components/footer";
-import useStore from "./popupStore";
+import Main from "@/components/main";
+import Input from "@/components/input";
+import Button from "@/components/button";
+import Alert from "@/components/alert";
+import Footer from "@/components/footer";
+import usePopupStore from "@/popup/popupStore";
 
 const App: React.FC = () => {
   const { image, error, setImage, setValue, removeValue, loadValue } =
-    useStore();
+    usePopupStore();
 
   useEffect(() => {
     loadValue();

@@ -1,7 +1,16 @@
 allowBuilds:
   esbuild: true
   unrs-resolver: true
-  core-js-pure: true
-  core-js: true
-  spawn-sync: true
   '@parcel/watcher': true
+minimumReleaseAge: 0
+overrides:
+  glob: ^15.0.16
+  test-exclude: ^8.0.0
+  "cheerio>encoding-sniffer": ^1.0.2
+  "@craftamap/esbuild-plugin-html>jsdom": ^31.3.0
+  "minimatch@>=7.0.0 <11.0.8": "^11.0.8"
+  "parse5@>=7.0.0 <8.1.1": "^8.1.1"
+  "css-what@>=6.0.0 <8.1.0": "^8.1.0"
+  "domutils@>=3.0.0 <4.1.0": "4.1.2"
+patchedDependencies:
+  "domutils@4.1.2": patches/domutils.patch

@@ -1,4 +1,4 @@
-import { subscribeBackdrop } from "../src/film/backdrop";
+import { subscribeBackdrop } from "@/film/backdrop";
 
 describe("subscribeBackdrop", () => {
   const element = {};

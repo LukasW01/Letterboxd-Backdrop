@@ -1,5 +1,5 @@
-import { tryCatch } from "../util/throw";
-import { img } from "../util/validation";
+import { tryCatch } from "@/util/throw";
+import { img } from "@/util/validation";
 import polyfill, { Tabs } from "webextension-polyfill";
 import { create } from "zustand";
 

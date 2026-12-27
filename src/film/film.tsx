@@ -1,7 +1,7 @@
 import ReactDOM from "react-dom/client";
 import React, { useEffect, useSyncExternalStore } from "react";
-import { getBackdrop, subscribeBackdrop } from "./backdrop";
-import useFilmStore from "./filmStore";
+import { getBackdrop, subscribeBackdrop } from "@/film/backdrop";
+import useFilmStore from "@/film/filmStore";
 
 export const Film: React.FC = () => {
   const { image, setValue, eventListener } = useFilmStore();
