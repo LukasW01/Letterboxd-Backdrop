@@ -1,4 +1,4 @@
-import useFilmStore from "../src/film/filmStore";
+import useFilmStore from "@/film/filmStore";
 import polyfill from "webextension-polyfill";
 
 jest.mock("webextension-polyfill", () => ({
