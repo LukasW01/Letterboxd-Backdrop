@@ -2719,8 +2719,8 @@ packages:
   node-addon-api@7.1.1:
     resolution: {integrity: sha512-5m3bsyrjFWE1xf7nz7YXdN4udnVtXK6/Yfgn5qnahL6bCkf2yKt4k3nuTKAtT4r3IG8JNR2ncsIMdZuAzJjHQQ==}
 
-  node-forge@1.4.5:
-    resolution: {integrity: sha512-z5BfO63F15VDXH2JaidFCClCyILPNIKoy1IewBTLXecAmQGNsSGbepQR+jOpam3QXvs94vj1VP6j6i4QtOojmA==}
+  node-forge@1.5.0:
+    resolution: {integrity: sha512-tgu4P1sZf7VLoFb6MYApMTG1R2wEItBN7GFtY180fgwO7ePGH7yIzRK97YsRiRJJZZTwEFOHnz+naCvz8DJgMQ==}
     engines: {node: '>= 6.13.0'}
 
   node-int64@0.4.0:
@@ -3754,7 +3754,7 @@ snapshots:
       '@types/node-forge': 1.3.14
       commander: 15.1.0
       debug: 4.4.3(supports-color@8.1.1)
-      node-forge: 1.4.5
+      node-forge: 1.5.0
       split: 1.0.1
     transitivePeerDependencies:
       - supports-color
@@ -6453,7 +6453,7 @@ snapshots:
 
   node-addon-api@7.1.1: {}
 
-  node-forge@1.4.5: {}
+  node-forge@1.5.0: {}
 
   node-int64@0.4.0: {}
 
